@@ -1,3 +1,3 @@
 Welcome to the chirp-chain wiki!
 
-[[materials-list]]
+[[Materials List|materials-list]]
