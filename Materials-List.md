@@ -1,15 +1,17 @@
+Estimates are PER STATION
+
 ## Electronics:
-* Tablet
+* Tablet - $60 - $120
 * Keyboard?
-* Amp
-* Speaker
-* Microphone
-* Tablet power supply
-* Table power cable
-* Audio cable to amp
-* Speaker wire
-* Mic cable to tablet
-* Power distribution cabling
+* Amp - $50?
+* Speaker - $50? (1-2 per station)
+* Microphone - $30? (1-2 per station)
+* Tablet power supply - $15
+* Table power cable - $5
+* Audio cable to amp - $5-$25
+* Speaker wire - $10-35? (per speaker)
+* Mic cable to tablet - $5-$10 (per speaker)
+* Power distribution cabling - $40?
 
 ## Construction/mounting:
 * Plywood
