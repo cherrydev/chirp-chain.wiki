@@ -16,7 +16,8 @@ Estimates are PER STATION
 ## Construction/mounting:
 * Plywood
 * 2x4s
-* Paint
+* Paint - $20
+* shingles - $15
 * Coroplast (?) to make speaker horns/mic pickup
 * Dryer vent hose for speaker horns?
 * Weatherproofing for table
