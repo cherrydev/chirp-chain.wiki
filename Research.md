@@ -1,0 +1,1 @@
+[Chirp Signal-Based Aerial Acoustic Communication for Smart Devices](http://www.mwnl.snu.ac.kr/~schoi/publication/Conferences/15-INFOCOM-HWLEE.pdf)
